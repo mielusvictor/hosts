@@ -21,3 +21,4 @@ while read -r ip name rest; do
 
     verificare_ip "$name" "$ip" "$DNS_SERVER"
 done < /etc/hosts
+echo "Mario Rotaru"
